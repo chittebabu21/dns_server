@@ -1,7 +1,7 @@
 import base64  # used to decode get requests
 import dns.message
 from aiohttp import web  # used to build async http server to handle doh requests
-from dns_resolver import resolve
+from .dns_resolver import resolve
 
 
 async def handle_doh(request: web.Request) -> web.Response:
